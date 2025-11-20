@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Master</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <div class="container">
+        <!-- Start Screen -->
+        <div id="start-screen" class="screen active">
+            <h1 class="title">Quiz Master</h1>
+            <p class="subtitle">Test your knowledge with random questions!</p>
+            <button id="start-btn" class="btn primary-btn">Start Quiz</button>
+        </div>
+
+        <!-- Quiz Screen -->
+        <div id="quiz-screen" class="screen">
+            <div class="header">
+                <div class="progress-container">
+                    <div class="progress-bar" id="progress-bar"></div>
+                </div>
+                <div class="score-badge">Score: <span id="current-score">0</span></div>
+            </div>
+
+            <div class="question-card">
+                <h2 id="question-text">Question goes here?</h2>
+                <div class="options-container" id="options-container">
+                    <!-- Options will be injected here -->
+                </div>
+            </div>
+
+            <div class="controls">
+                <span id="question-counter">1 / 10</span>
+                <button id="next-btn" class="btn secondary-btn" disabled>Next Question</button>
+            </div>
+        </div>
+
+        <!-- Result Screen -->
+        <div id="result-screen" class="screen">
+            <div class="result-card">
+                <h2>Quiz Completed!</h2>
+                <div class="score-circle">
+                    <span id="final-score">0</span>
+                    <span class="total">/ 10</span>
+                </div>
+                <p id="feedback-text">Great job!</p>
+                <div class="result-actions">
+                    <button id="restart-btn" class="btn primary-btn">Play Again (All Questions)</button>
+                    <button id="retry-wrong-btn" class="btn secondary-btn"
+                        style="display: none; margin-top: 1rem;">Retry Wrong Questions</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
